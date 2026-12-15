@@ -1,4 +1,5 @@
 # disc-dog-gadget-policies
 
 Public privacy policy and support pages for the disc dog apps, served with GitHub Pages.
-One folder per app (`magic-edit/`, …), each with `privacy.html` and `support.html`; `index.html` links them all.
+`privacy.html` is one policy for every app and device (a section each). One folder per app (`magic-edit/`, …) holds
+its `support.html`; `index.html` links them all.
